@@ -1,3 +1,7 @@
+# Objetivo do sistema e contexto de uso
+
+
+# Caracterist
 # Requisitos Não Funcionais
 ## Linguagem de programação
 C# e .NET
