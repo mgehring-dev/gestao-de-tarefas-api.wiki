@@ -3,8 +3,12 @@ Prover uma API RESTful para um sistema de gestão de tarefas colaborativas.
 
 # Glossário
 # Caracteristica arquitetural
+Monolito modular
 
-A API é dividida em 3 camadas:
+# Estilo Arquitetural
+Web Service
+
+A API é dividida em 3 modulo:
 * [Usuários](https://github.com/mgehring-dev/gestao-de-tarefas/wiki/Vis%C3%A3o-Geral/_edit#usu%C3%A1rios)
 * [Tarefas](https://github.com/mgehring-dev/gestao-de-tarefas/wiki/Vis%C3%A3o-Geral/_edit#tarefas)
 * [Autenticação](https://github.com/mgehring-dev/gestao-de-tarefas/wiki/Vis%C3%A3o-Geral/_edit#autentica%C3%A7%C3%A3o)
