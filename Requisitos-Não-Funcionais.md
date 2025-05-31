@@ -1,3 +1,7 @@
+
+![image](https://github.com/user-attachments/assets/5f442590-5f56-4731-9608-6f944b45279b)
+
+
 ## Linguagem de programação
 C# e .NET
 ## Padrão arquitetural
