@@ -1,3 +1,8 @@
+é necessário entregar uma documentação técnica detalhando as decisões
+arquiteturais e um conjunto de testes automatizados
+
+![image](https://github.com/user-attachments/assets/358e5e9d-9656-40c6-bff4-dd5f01dbc3a6)
+
 Modelo inicial:
 
 ![image](https://github.com/user-attachments/assets/5f442590-5f56-4731-9608-6f944b45279b)
