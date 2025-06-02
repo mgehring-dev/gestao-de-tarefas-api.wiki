@@ -1,6 +1,8 @@
 Modelo inicial:
+
 ![image](https://github.com/user-attachments/assets/5f442590-5f56-4731-9608-6f944b45279b)
 Modelo final:
+
 ![image](https://github.com/user-attachments/assets/148039d7-c907-485e-a8a7-8b550f9ee85a)
 
 ## Linguagem de programação
